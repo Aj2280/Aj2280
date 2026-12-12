@@ -1,46 +1,46 @@
 <div align="center">
 
-  <!-- Header Typing Animation -->
-  <a href="https://github.com/Aj2280">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Hey+there%2C+I'm+Abhi+%E2%9C%A8;AI+Engineer+%26+Software+Architect+%F0%9F%A4%96;Building+Autonomous+Multi-Agent+System+%E2%9A%A1;Shipping+Scalable+GenAI+Infra+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+  <h1>Hi, I’m Abhi 👋</h1>
+  <p>AI engineer and software architect</p>
 
   <p align="center">
-    <strong>Architecting Intelligence: Multi-Agent Systems • Production RAG • Scalable Cloud Backends</strong>
-  </p>
-
-  <!-- Clean Social Pills -->
-  <p align="center">
-    <a href="https://linkedin.com/in/abhishek-jadhav-3a1b0b260/" target="_blank">
+    <a href="https://linkedin.com/in/abhishek-jadhav-3a1b0b260/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     &nbsp;
-    <a href="https://x.com/AbhishekJa78733" target="_blank">
+    <a href="https://x.com/AbhishekJa78733">
       <img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=flat-square&logo=x&logoColor=white" alt="Twitter/X" />
     </a>
     &nbsp;
-    <a href="https://huggingface.co/Abhi2280" target="_blank">
+    <a href="https://huggingface.co/Abhi2280">
       <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
     </a>
-  
   </p>
 
 </div>
 
----
+I build AI tools in Python. With Agent-OS, you can describe an app and try it in the same browser window. With SovereignRAG, you can ask questions about files on your own machine and follow each answer back to the source.
 
-### ⚡ Executive Summary
+## Selected projects
 
-I am a **Software Architect and AI Engineer** building production-grade **multi-agent architectures**, **high-performance RAG pipelines**, and **scalable cloud backends**. I focus on turning experimental frontier AI models into resilient, enterprise-ready systems.
+| Project | What you can do with it |
+| --- | --- |
+| [Agent-OS](https://github.com/Aj2280/Agent-OS) | Build and preview an app in a chat workspace. Switch between hosted models and local models served by Ollama or LM Studio. |
+| [SovereignRAG](https://github.com/Aj2280/SovereignRAG) | Search local documents by keyword and meaning. Answers cite the page or section so you can check the original passage. |
+| [Atlas](https://github.com/Aj2280/AtlasAI-Financial-Assistant) | Send a voice question, chart, or annual report to a Telegram bot to compare companies or summarize an earnings report. |
+| [Advanced Multi-Agent Swarm](https://github.com/Aj2280/advanced-multi-agent) | Coordinate research, coding, and analysis agents. Redis tracks the current session, and ChromaDB lets agents retrieve relevant material from earlier tasks. |
 
-- 🔭 **Building:** Autonomous agent swarms with stateful multi-model orchestration.
-- 🚀 **Open Source:** Active contributor with **15+ merged PRs** on [`BasedHardware/omi`](https://github.com/BasedHardware/omi) (AI wearables ecosystem).
-- 🧠 **Focus Areas:** Multi-Agent Consensus, LLM Tool Routing, Vector Retrieval, Low-Latency Streaming APIs.
-- 💬 **Ask me about:** Python/FastAPI backends, Next.js architecture, Agentic AI frameworks, and PostgreSQL tuning.
+## Open source
 
----
+I contribute to Omi, an open-source AI wearable. A few of my merged changes show the range of that work.
 
-### 🛠️ Tech Stack & Skills
+- **Device pairing.** If a connection fails during setup, the device stays on screen so the user can retry. [Pairing fix](https://github.com/BasedHardware/omi/pull/20816)
+- **Python CLI.** A request for 200 conversations used to stop after the first 100. The CLI now fetches the next page automatically. [Pagination fix](https://github.com/BasedHardware/omi/pull/13991)
+- **Documentation.** I wrote a Dogri quickstart covering installation, sign-in, and the first CLI commands. [Dogri guide](https://github.com/BasedHardware/omi/pull/13968)
+
+[See all my merged Omi pull requests](https://github.com/BasedHardware/omi/pulls?q=is%3Apr+is%3Amerged+author%3AAj2280)
+
+## Tools I use
 
 <div align="center">
 
@@ -66,42 +66,7 @@ I am a **Software Architect and AI Engineer** building production-grade **multi-
 
 ---
 
-### 🏆 Featured Projects & Contributions
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>⚡ <a href="https://github.com/Aj2280/Agent-OS">Agent-OS</a></h4>
-      <p><em>Autonomous Multi-Model AI Workspace</em></p>
-      <p>An intelligent, Artifacts-style agent workspace featuring real-time code execution previews, multi-modal document parsing, camera feeds, and automated multi-LLM tool routing across 7+ model providers.</p>
-      <p><code>Python</code> • <code>Multi-LLM</code> • <code>Tool Routing</code> • <code>Live Sandbox</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📈 <a href="https://github.com/Aj2280/AtlasAI-Financial-Assistant">AtlasAI Financial Assistant</a></h4>
-      <p><em>Multi-Agent Quantitative Financial Intelligence</em></p>
-      <p>A multi-modal quantitative advisory engine combining live financial market streams, balance-sheet extraction, and deterministic reasoning for portfolio risk analysis.</p>
-      <p><code>FastAPI</code> • <code>Quantitative RAG</code> • <code>Telemetry</code> • <code>PostgreSQL</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧠 <a href="https://github.com/Aj2280/advanced-multi-agent">Advanced Multi-Agent Swarm</a></h4>
-      <p><em>Distributed Microservices Architecture for Agent Systems</em></p>
-      <p>A scalable orchestration engine enabling parallel reasoning trees and automated task consensus across specialized agent swarms with Redis Pub/Sub.</p>
-      <p><code>Next.js</code> • <code>Cloud Run</code> • <code>Microservices</code> • <code>Redis</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌐 <a href="https://github.com/BasedHardware/omi/pulls?q=is%3Apr+author%3AAj2280">BasedHardware / Omi (Core Contributor)</a></h4>
-      <p><em>Open-Source AI Wearable Ecosystem</em></p>
-      <p>Shipped <strong>15+ approved production PRs</strong>: authored <code>omi-cli</code> SDK documentation, built boundary guards, connection pooling, and mutation testing suites.</p>
-      <p><code>Open Source</code> • <code>CLI SDK</code> • <code>Wearable AI</code> • <code>Production PRs</code></p>
-    </td>
-  </tr>
-</table>
-
----
-
-### 📊 GitHub Activity & Metrics
+## GitHub activity
 
 <div align="center">
   <!-- Dynamic Stats Card & Streak Card (Aligned & High Contrast) -->
@@ -121,11 +86,4 @@ I am a **Software Architect and AI Engineer** building production-grade **multi-
   <a href="https://github.com/Aj2280">
     <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Aj2280&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8&langs_count=8" alt="Top Languages" height="175" />
   </a>
-</div>
-
----
-
-<div align="center">
-  <sub>Let's connect and build something extraordinary!</sub><br />
-  <sub><i>"The future belongs to those who build the autonomous systems that build the future."</i></sub>
 </div>
