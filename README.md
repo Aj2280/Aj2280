@@ -22,10 +22,7 @@
     <a href="https://huggingface.co/Abhi2280" target="_blank">
       <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
     </a>
-    &nbsp;
-    <a href="https://github.com/sponsors/Aj2280" target="_blank">
-      <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white" alt="Sponsor" />
-    </a>
+  
   </p>
 
 </div>
