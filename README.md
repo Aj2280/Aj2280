@@ -26,10 +26,6 @@
     <a href="https://github.com/sponsors/Aj2280" target="_blank">
       <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white" alt="Sponsor" />
     </a>
-    &nbsp;
-    <a href="https://polar.sh/avlmt" target="_blank">
-      <img src="https://img.shields.io/badge/Polar-Support%20%26%20Tiers-0062FF?style=flat-square&logo=polar&logoColor=white" alt="Support on Polar" />
-    </a>
   </p>
 
 </div>
