@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="46" viewBox="0 0 540 46" role="img" aria-labelledby="title">
+  <title id="title">Abhi · AI engineer and software architect building multi-model workspaces and local document search</title>
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:22px;font-weight:600}
+    .line0{fill:#7442a3}.line1{fill:#006b84}.line2{fill:#a3325c}
+    .still{display:none;fill:#7442a3}
+    @media(prefers-color-scheme:dark){.line0{fill:#d6a8ff}.line1{fill:#71d6ef}.line2{fill:#ff9ec6}.still{fill:#d6a8ff}}
+    .line,.wipe,.cursor{animation-duration:15s;animation-delay:var(--delay);animation-iteration-count:infinite}
+    .line{animation-name:visible;animation-timing-function:step-end}
+    .wipe{animation-name:reveal;animation-timing-function:steps(var(--n),end)}
+    .cursor{animation-name:move;animation-timing-function:steps(var(--n),end)}
+    @keyframes visible{0%,32.99%{opacity:1}33%,100%{opacity:0}}
+    @keyframes reveal{0%{width:0}11%,26%{width:var(--w)}32%,100%{width:0}}
+    @keyframes move{0%{transform:translateX(0)}11%,26%{transform:translateX(var(--w))}32%,100%{transform:translateX(0)}}
+    @media(prefers-reduced-motion:reduce){.motion{display:none}.still{display:inline}.line,.wipe,.cursor{animation:none}}
+  </style>
+  <g class="motion">
+  <g transform="translate(56.3 0)">
+    <g class="line line0" style="--w:422.4px;--n:32;--delay:0s">
+      <defs><clipPath id="clip0"><rect class="wipe" width="422.4" height="46"/></clipPath></defs>
+      <text y="32" textLength="422.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip0)">AI engineer &amp; software architect</text>
+      <g class="cursor"><rect x="2" y="12" width="2.6" height="24" rx="1"/></g>
+    </g>
+  </g>
+  <g transform="translate(43.1 0)">
+    <g class="line line1" style="--w:448.8px;--n:34;--delay:-10s">
+      <defs><clipPath id="clip1"><rect class="wipe" width="448.8" height="46"/></clipPath></defs>
+      <text y="32" textLength="448.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip1)">Building multi-model AI workspaces</text>
+      <g class="cursor"><rect x="2" y="12" width="2.6" height="24" rx="1"/></g>
+    </g>
+  </g>
+  <g transform="translate(49.7 0)">
+    <g class="line line2" style="--w:435.6px;--n:33;--delay:-5s">
+      <defs><clipPath id="clip2"><rect class="wipe" width="435.6" height="46"/></clipPath></defs>
+      <text y="32" textLength="435.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip2)">Making local documents searchable</text>
+      <g class="cursor"><rect x="2" y="12" width="2.6" height="24" rx="1"/></g>
+    </g>
+  </g>
+  </g>
+  <text class="still" x="270" y="32" text-anchor="middle">AI engineer &amp; software architect</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="28" viewBox="0 0 153 28" role="img" aria-label="Omi — 20+ merged PRs">
+  <defs><clipPath id="shape"><rect width="153" height="28" rx="6"/></clipPath></defs>
+  <g clip-path="url(#shape)"><rect width="153" height="28" fill="#303849"/><rect x="51" width="102" height="28" fill="#7746a8"/></g>
+  <g transform="translate(7 7) scale(.85)" fill="none" stroke="#e3eaf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><circle cx="4" cy="3" r="1.7"/><circle cx="4" cy="13" r="1.7"/><circle cx="12" cy="12.8" r="1.7"/><path d="M4 5v6m1-7c1.2 4.5 7 2.5 7 6.8"/></g>
+  <g fill="#fff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="11.7" font-weight="600"><text x="25" y="18.4">Omi</text><text x="102" y="18.4" text-anchor="middle">20+ merged PRs</text></g>
+</svg>
