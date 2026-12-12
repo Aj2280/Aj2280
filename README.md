@@ -1,7 +1,10 @@
 <h1 align="center">Hi, I’m Abhi 👋</h1>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/profile/typing.svg" width="540" alt="AI engineer and software architect building multi-model AI workspaces and local document search">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/profile/headline-still.svg">
+    <img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/profile/typing.svg" width="540" alt="AI engineer and software architect building multi-model AI workspaces and local document search">
+  </picture>
 </p>
 
 <p align="center">
