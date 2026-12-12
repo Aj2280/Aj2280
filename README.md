@@ -1,89 +1,49 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/profile-banner.jpg" alt="Abhi — AI Engineer and Software Architect" width="100%">
+</p>
 
-  <h1>Hi, I’m Abhi 👋</h1>
-  <p>AI engineer and software architect</p>
+I build AI tools in Python. Two questions shape my work. How quickly can you try what an agent just built? And when a model answers a question about a document, can you find the passage it used?
 
-  <p align="center">
-    <a href="https://linkedin.com/in/abhishek-jadhav-3a1b0b260/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    &nbsp;
-    <a href="https://x.com/AbhishekJa78733">
-      <img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=flat-square&logo=x&logoColor=white" alt="Twitter/X" />
-    </a>
-    &nbsp;
-    <a href="https://huggingface.co/Abhi2280">
-      <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-    </a>
-  </p>
+[LinkedIn](https://linkedin.com/in/abhishek-jadhav-3a1b0b260/) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/Abhi2280) &nbsp;·&nbsp; [X](https://x.com/AbhishekJa78733)
 
-</div>
+## Featured project · Agent-OS
 
-I build AI tools in Python. With Agent-OS, you can describe an app and try it in the same browser window. With SovereignRAG, you can ask questions about files on your own machine and follow each answer back to the source.
+Describe a small app in chat, then try it in the preview pane beside the conversation. You can inspect the generated code, see the tool output, and switch between hosted models and local models running in Ollama or LM Studio.
 
-## Selected projects
+<p align="center">
+  <a href="https://github.com/Aj2280/Agent-OS">
+    <img src="https://raw.githubusercontent.com/Aj2280/Agent-OS/bd8f412a66e618cbbcfc3c925952d0169c94346c/screenshots/dashboard-chat.png" alt="Agent-OS workspace with a model selector on the left, chat in the middle, and an app preview on the right" width="620">
+  </a>
+</p>
 
-| Project | What you can do with it |
+[Explore the source](https://github.com/Aj2280/Agent-OS) &nbsp;·&nbsp; [Run it locally](https://github.com/Aj2280/Agent-OS#-quick-start)
+
+## More projects
+
+- **[SovereignRAG](https://github.com/Aj2280/SovereignRAG)** searches documents on your own machine. It combines keyword and vector search, then cites the page or section behind each answer.
+- **[Atlas](https://github.com/Aj2280/AtlasAI-Financial-Assistant)** brings equity research into Telegram. Send a voice question to compare two companies, or upload an annual report for a summary.
+- **[Advanced Multi-Agent Swarm](https://github.com/Aj2280/advanced-multi-agent)** coordinates research, coding, and analysis agents. It uses Redis for session state and ChromaDB to recall earlier work.
+
+## Contributions to Omi
+
+I contribute to Omi, an open-source AI wearable. These changes span the mobile app, the command-line tools, and the docs.
+
+| Merged change | What it improved |
 | --- | --- |
-| [Agent-OS](https://github.com/Aj2280/Agent-OS) | Build and preview an app in a chat workspace. Switch between hosted models and local models served by Ollama or LM Studio. |
-| [SovereignRAG](https://github.com/Aj2280/SovereignRAG) | Search local documents by keyword and meaning. Answers cite the page or section so you can check the original passage. |
-| [Atlas](https://github.com/Aj2280/AtlasAI-Financial-Assistant) | Send a voice question, chart, or annual report to a Telegram bot to compare companies or summarize an earnings report. |
-| [Advanced Multi-Agent Swarm](https://github.com/Aj2280/advanced-multi-agent) | Coordinate research, coding, and analysis agents. Redis tracks the current session, and ChromaDB lets agents retrieve relevant material from earlier tasks. |
+| [Device pairing](https://github.com/BasedHardware/omi/pull/20816) | A failed connection keeps the device visible and offers a retry during setup. |
+| [CLI pagination](https://github.com/BasedHardware/omi/pull/13991) | Asking for 200 conversations now fetches the second page automatically. |
+| [Dogri quickstart](https://github.com/BasedHardware/omi/pull/13968) | Dogri-speaking developers can install the CLI, sign in, and run their first commands in their own language. |
 
-## Open source
+[Browse my merged Omi pull requests](https://github.com/BasedHardware/omi/pulls?q=is%3Apr+is%3Amerged+author%3AAj2280)
 
-I contribute to Omi, an open-source AI wearable. A few of my merged changes show the range of that work.
+## Tools I work with
 
-- **Device pairing.** If a connection fails during setup, the device stays on screen so the user can retry. [Pairing fix](https://github.com/BasedHardware/omi/pull/20816)
-- **Python CLI.** A request for 200 conversations used to stop after the first 100. The CLI now fetches the next page automatically. [Pagination fix](https://github.com/BasedHardware/omi/pull/13991)
-- **Documentation.** I wrote a Dogri quickstart covering installation, sign-in, and the first CLI commands. [Dogri guide](https://github.com/BasedHardware/omi/pull/13968)
+**Applications** &nbsp; `Python` · `FastAPI` · `TypeScript` · `Next.js`  
+**Storage and retrieval** &nbsp; `PostgreSQL` · `Redis` · `Qdrant` · `ChromaDB`  
+**Deployment** &nbsp; `Docker` · `Google Cloud` · `GitHub Actions`
 
-[See all my merged Omi pull requests](https://github.com/BasedHardware/omi/pulls?q=is%3Apr+is%3Amerged+author%3AAj2280)
+<details>
+  <summary>GitHub activity</summary>
 
-## Tools I use
-
-<div align="center">
-
-  <!-- Modern Unified Skill Icons -->
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,typescript,postgres,redis,nextjs,react,tailwind,docker,gcp,git&theme=dark" alt="Tech Stack Icons" />
-  </a>
-
-</div>
-
-<br />
-
-<div align="center">
-
-| Domain | Technologies & Frameworks |
-| :--- | :--- |
-| **AI & LLM Orchestration** | OpenAI, Claude, LangChain, AutoGen, Hugging Face, PyTorch, RAG Pipelines |
-| **Backend & Databases** | Python, FastAPI, Node.js, TypeScript, PostgreSQL, Redis, REST & SSE |
-| **Frontend & UI/UX** | React, Next.js, Tailwind CSS, TypeScript, Vite |
-| **DevOps & Cloud** | Google Cloud Platform (GCP), Docker, GitHub Actions, Linux, CI/CD |
-
-</div>
-
----
-
-## GitHub activity
-
-<div align="center">
-  <!-- Dynamic Stats Card & Streak Card (Aligned & High Contrast) -->
-  <a href="https://github.com/Aj2280">
-    <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Aj2280&show_icons=true&show_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F43F5E&text_color=94A3B8" alt="GitHub Stats" height="175" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Aj2280">
-    <img src="https://streak-stats.demolab.com/?user=Aj2280&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F43F5E&currStreakLabel=38BDF8" alt="GitHub Streak" height="175" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <!-- Top Languages Card -->
-  <a href="https://github.com/Aj2280">
-    <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Aj2280&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8&langs_count=8" alt="Top Languages" height="175" />
-  </a>
-</div>
+  <img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/github-metrics.svg" alt="My GitHub activity, contribution calendar, and coding statistics" width="480">
+</details>
