@@ -36,13 +36,11 @@ I build Python tools for running AI agents and searching local documents. I also
 ## Selected work
 
 <p>
-  <a href="https://github.com/Aj2280/Agent-OS"><img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/projects/agent-os.svg" width="374" alt="Agent-OS — Build an app in chat, then test it in a live preview beside the conversation."></a>
+  <a href="https://github.com/Aj2280/advanced-multi-agent"><img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/projects/advanced-multi-agent.svg" width="374" alt="advanced-multi-agent — Coordinate research, coding, and analysis agents with shared memory."></a>
   <a href="https://github.com/Aj2280/SovereignRAG"><img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/projects/sovereignrag.svg" width="374" alt="SovereignRAG — Ask questions about local documents and follow citations back to the page or section."></a>
   <a href="https://github.com/BasedHardware/omi/pulls?q=is%3Apr+is%3Amerged+author%3AAj2280"><img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/projects/omi.svg" width="374" alt="Omi contributions — Fixed device pairing and CLI pagination, and wrote the Dogri quickstart."></a>
   <a href="https://github.com/Aj2280/AtlasAI-Financial-Assistant"><img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/projects/atlas.svg" width="374" alt="Atlas — Compare companies in Telegram by voice, or upload an annual report for a summary."></a>
 </p>
-
-Also on GitHub · [Advanced Multi-Agent Swarm](https://github.com/Aj2280/advanced-multi-agent)
 
 <details>
   <summary>Three merged changes to Omi</summary>
