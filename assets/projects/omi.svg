@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="374" height="139" viewBox="0 0 374 139" role="img" aria-labelledby="title desc">
+  <title id="title">Omi contributions</title>
+  <desc id="desc">Fixed device pairing and CLI pagination, and wrote the Dogri quickstart. Open source  ·  Merged pull requests.</desc>
+  <style>
+    .panel{fill:#fcfdff;stroke:#d2dae4}.heading{fill:#202c3b}.body{fill:#35475a}.meta{fill:#536275}.tile{fill:#f1ecf7}.ink{stroke:#72539d}.arrow{stroke:#637487}
+    @media (prefers-color-scheme: dark){.panel{fill:#151b23;stroke:#34404e}.heading{fill:#edf2f8}.body{fill:#c4cfdc}.meta{fill:#a1b1c5}.tile{fill:#30263f}.ink{stroke:#c9aff1}.arrow{stroke:#96a7bc}}
+  </style>
+  <rect class="panel" x="1" y="3" width="371" height="131" rx="11"/>
+  <rect class="tile" x="17" y="18" width="31" height="31" rx="8"/>
+  <g class="ink" transform="translate(22 23) scale(.88)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.4"/><circle cx="6" cy="19" r="2.4"/><circle cx="18" cy="19" r="2.4"/><path d="M6 7.4v9.2m12 0v-4.4c0-4-2-6.2-6-6.2h-1m3-3-3 3 3 3"/></g>
+  <path class="arrow" d="M342 36l9-9m-7 0h7v7" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+    <text class="heading" x="59" y="40" font-weight="650" font-size="19">Omi contributions</text>
+    <text class="body" font-size="15"><tspan x="17" y="73">Fixed device pairing and CLI pagination,</tspan><tspan x="17" y="94">and wrote the Dogri quickstart.</tspan></text>
+    <text class="meta" x="17" y="119" font-size="12.5" font-weight="500">Open source  ·  Merged pull requests</text>
+  </g>
+</svg>

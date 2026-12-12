@@ -1,49 +1,35 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/profile-banner.jpg" alt="Abhi — AI Engineer and Software Architect" width="100%">
+# Hi, I’m Abhi
+
+I’m an AI engineer and software architect. I build Python tools that let people run apps created by AI agents and find answers in their own documents. I also contribute to Omi, an open-source AI wearable.
+
+[LinkedIn](https://linkedin.com/in/abhishek-jadhav-3a1b0b260/) · [Hugging Face](https://huggingface.co/Abhi2280) · [X](https://x.com/AbhishekJa78733)
+
+<p>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg" alt="Python" title="Python" width="32" height="32">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/FastAPI.svg" alt="FastAPI" title="FastAPI" width="32" height="32">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/TypeScript.svg" alt="TypeScript" title="TypeScript" width="32" height="32">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/NextJS-Dark.svg" alt="Next.js" title="Next.js" width="32" height="32">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/PostgreSQL-Dark.svg" alt="PostgreSQL" title="PostgreSQL" width="32" height="32">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Redis-Dark.svg" alt="Redis" title="Redis" width="32" height="32">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Docker.svg" alt="Docker" title="Docker" width="32" height="32">
 </p>
 
-I build AI tools in Python. Two questions shape my work. How quickly can you try what an agent just built? And when a model answers a question about a document, can you find the passage it used?
+## Selected work
 
-[LinkedIn](https://linkedin.com/in/abhishek-jadhav-3a1b0b260/) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/Abhi2280) &nbsp;·&nbsp; [X](https://x.com/AbhishekJa78733)
-
-## Featured project · Agent-OS
-
-Describe a small app in chat, then try it in the preview pane beside the conversation. You can inspect the generated code, see the tool output, and switch between hosted models and local models running in Ollama or LM Studio.
-
-<p align="center">
-  <a href="https://github.com/Aj2280/Agent-OS">
-    <img src="https://raw.githubusercontent.com/Aj2280/Agent-OS/bd8f412a66e618cbbcfc3c925952d0169c94346c/screenshots/dashboard-chat.png" alt="Agent-OS workspace with a model selector on the left, chat in the middle, and an app preview on the right" width="620">
-  </a>
+<p>
+  <a href="https://github.com/Aj2280/Agent-OS"><img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/projects/agent-os.svg" width="374" alt="Agent-OS — Build an app in chat, then test it in a live preview beside the conversation."></a>
+  <a href="https://github.com/Aj2280/SovereignRAG"><img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/projects/sovereignrag.svg" width="374" alt="SovereignRAG — Ask questions about local documents and follow citations back to the page or section."></a>
+  <a href="https://github.com/BasedHardware/omi/pulls?q=is%3Apr+is%3Amerged+author%3AAj2280"><img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/projects/omi.svg" width="374" alt="Omi contributions — Fixed device pairing and CLI pagination, and wrote the Dogri quickstart."></a>
+  <a href="https://github.com/Aj2280/AtlasAI-Financial-Assistant"><img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/assets/projects/atlas.svg" width="374" alt="Atlas — Compare companies in Telegram by voice, or upload an annual report for a summary."></a>
 </p>
 
-[Explore the source](https://github.com/Aj2280/Agent-OS) &nbsp;·&nbsp; [Run it locally](https://github.com/Aj2280/Agent-OS#-quick-start)
-
-## More projects
-
-- **[SovereignRAG](https://github.com/Aj2280/SovereignRAG)** searches documents on your own machine. It combines keyword and vector search, then cites the page or section behind each answer.
-- **[Atlas](https://github.com/Aj2280/AtlasAI-Financial-Assistant)** brings equity research into Telegram. Send a voice question to compare two companies, or upload an annual report for a summary.
-- **[Advanced Multi-Agent Swarm](https://github.com/Aj2280/advanced-multi-agent)** coordinates research, coding, and analysis agents. It uses Redis for session state and ChromaDB to recall earlier work.
-
-## Contributions to Omi
-
-I contribute to Omi, an open-source AI wearable. These changes span the mobile app, the command-line tools, and the docs.
-
-| Merged change | What it improved |
-| --- | --- |
-| [Device pairing](https://github.com/BasedHardware/omi/pull/20816) | A failed connection keeps the device visible and offers a retry during setup. |
-| [CLI pagination](https://github.com/BasedHardware/omi/pull/13991) | Asking for 200 conversations now fetches the second page automatically. |
-| [Dogri quickstart](https://github.com/BasedHardware/omi/pull/13968) | Dogri-speaking developers can install the CLI, sign in, and run their first commands in their own language. |
-
-[Browse my merged Omi pull requests](https://github.com/BasedHardware/omi/pulls?q=is%3Apr+is%3Amerged+author%3AAj2280)
-
-## Tools I work with
-
-**Applications** &nbsp; `Python` · `FastAPI` · `TypeScript` · `Next.js`  
-**Storage and retrieval** &nbsp; `PostgreSQL` · `Redis` · `Qdrant` · `ChromaDB`  
-**Deployment** &nbsp; `Docker` · `Google Cloud` · `GitHub Actions`
+Also on GitHub · [Advanced Multi-Agent Swarm](https://github.com/Aj2280/advanced-multi-agent)
 
 <details>
-  <summary>GitHub activity</summary>
+  <summary>Three merged changes to Omi</summary>
 
-  <img src="https://raw.githubusercontent.com/Aj2280/Aj2280/main/github-metrics.svg" alt="My GitHub activity, contribution calendar, and coding statistics" width="480">
+- [Keep a discovered device visible so pairing can be retried](https://github.com/BasedHardware/omi/pull/20816)
+- [Fetch additional pages when a CLI request exceeds the server limit](https://github.com/BasedHardware/omi/pull/13991)
+- [Add a Dogri quickstart for the Python CLI](https://github.com/BasedHardware/omi/pull/13968)
+
 </details>
